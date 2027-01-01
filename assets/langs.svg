@@ -6,28 +6,28 @@
   <clipPath id="c"><rect x="24" y="70" width="372" height="10" rx="5"/></clipPath>
   <rect x="24" y="70" width="372" height="10" rx="5" fill="#1d2b33"/>
   <g clip-path="url(#c)">
-  <rect x="24.0" y="70" width="133.9" height="10" fill="#14e0c4"/>
-  <rect x="157.9" y="70" width="96.9" height="10" fill="#3b9eff"/>
-  <rect x="254.8" y="70" width="82.7" height="10" fill="#f7df1e"/>
-  <rect x="337.5" y="70" width="42.8" height="10" fill="#e34f26"/>
-  <rect x="380.3" y="70" width="6.5" height="10" fill="#a78bfa"/>
-  <rect x="386.8" y="70" width="4.1" height="10" fill="#5d7480"/>
+  <rect x="24.0" y="70" width="132.7" height="10" fill="#14e0c4"/>
+  <rect x="156.7" y="70" width="95.9" height="10" fill="#3b9eff"/>
+  <rect x="252.6" y="70" width="83.3" height="10" fill="#f7df1e"/>
+  <rect x="335.9" y="70" width="42.5" height="10" fill="#e34f26"/>
+  <rect x="378.5" y="70" width="7.5" height="10" fill="#a78bfa"/>
+  <rect x="386.0" y="70" width="4.0" height="10" fill="#5d7480"/>
   </g>
   <circle cx="29" cy="107" r="5" fill="#14e0c4"/>
   <text x="42" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#d6e4e2">TypeScript</text>
-  <text x="194" y="112" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">36.0%</text>
+  <text x="194" y="112" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">35.7%</text>
   <circle cx="219" cy="107" r="5" fill="#3b9eff"/>
   <text x="232" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#d6e4e2">Swift</text>
-  <text x="384" y="112" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">26.0%</text>
+  <text x="384" y="112" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">25.8%</text>
   <circle cx="29" cy="135" r="5" fill="#f7df1e"/>
   <text x="42" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#d6e4e2">JavaScript</text>
-  <text x="194" y="140" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">22.2%</text>
+  <text x="194" y="140" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">22.4%</text>
   <circle cx="219" cy="135" r="5" fill="#e34f26"/>
   <text x="232" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#d6e4e2">Python</text>
-  <text x="384" y="140" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">11.5%</text>
+  <text x="384" y="140" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">11.4%</text>
   <circle cx="29" cy="163" r="5" fill="#a78bfa"/>
   <text x="42" y="168" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#d6e4e2">HTML</text>
-  <text x="194" y="168" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">1.7%</text>
+  <text x="194" y="168" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">2.0%</text>
   <circle cx="219" cy="163" r="5" fill="#5d7480"/>
   <text x="232" y="168" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#d6e4e2">Shell</text>
   <text x="384" y="168" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b9da3">1.1%</text>
